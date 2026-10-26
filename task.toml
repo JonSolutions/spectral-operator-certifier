@@ -1,0 +1,12 @@
+[task]
+name = "afterquery/spectral-operator-certifier"
+domain = "Mathematical Sciences"
+field = "Applied Mathematics & Scientific Computing"
+compute = "CPU"
+gpu = false
+
+[author]
+name = "James Balamuta"
+
+[artifacts]
+paths = ["/app/solver"]
